@@ -1,0 +1,2 @@
+# 特定のパス配下の拡張子なしファイルすべてを指定する
+src/* linguist-language=Assembly
